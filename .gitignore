@@ -1,0 +1,13 @@
+# Assignment and notes
+*.docx
+*.md
+
+# Blank starter file and old design backup
+/AmazonETL.pbix
+*_old_design.pbix
+
+# Solution archive, Office and Power BI temp files
+*.rar
+~$*
+*.tmp
+.claude/
