@@ -11,3 +11,6 @@
 ~$*
 *.tmp
 .claude/
+
+# The repo README is kept; the assignment README.md in the root is not
+!/.github/README.md
