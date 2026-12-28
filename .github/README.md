@@ -62,7 +62,7 @@ You need SQL Server 2017 or later and Power BI Desktop on Windows.
 
 2. Open `AmazonETL_dashboard.pbix`. It connects to `localhost` and the database `AmazonETL` with your Windows account. If your server has another name, change it under **Transform data > Data source settings**.
 
-In Power BI Desktop, hold Ctrl and click to use the sidebar menu.
+In Power BI Desktop, hold Ctrl and click to use the menu at the top.
 
 ## Rules behind the numbers
 
